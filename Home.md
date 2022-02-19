@@ -6,4 +6,4 @@
 
 1. <a href="https://github.com/gokulapap/Reconator/wiki/About">About</a>
 1. <a href="">Installation video</a>
-1. <a href="">FAQ</a>
+1. <a href="https://github.com/gokulapap/Reconator/wiki/FAQ">FAQ</a>
