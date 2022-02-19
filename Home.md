@@ -1,4 +1,4 @@
-<img src="https://i.imgur.com/mi409eE.png" height=150px width=550px>
+<img src="https://i.imgur.com/mi409eE.png" height=80px width=300px>
 
 #### Welcome to Reconator Wiki !
 
