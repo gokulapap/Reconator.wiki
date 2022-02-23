@@ -1,7 +1,7 @@
 ### Frequently asked Questions (FAQ) 
 
 - **Why i am not able to deploy ?** <br>
-&nbsp;&nbsp;&nbsp;&nbsp; Watch the Installation video carefully and follow each step correctly to avoid error ?
+&nbsp;&nbsp;&nbsp;&nbsp; Watch the Installation video carefully and follow each step correctly to avoid error!
 
 - **Why i am not getting notifications on telegram ?** <br>
  &nbsp;&nbsp;&nbsp;&nbsp; Once you created a new bot in telegram and to receive notifications from that bot you need to start the bot, Go to that bot and click /start, Then you can receive notifications
